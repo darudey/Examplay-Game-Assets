@@ -1,0 +1,28 @@
+{
+  "project": "Examplay",
+  "package": "Three Soldier Units - 8 Approved Animation Batches",
+  "total_batches": 8,
+  "frames_per_batch": 6,
+  "total_frames": 48,
+  "frame_size_px": [
+    512,
+    512
+  ],
+  "format": "PNG RGBA",
+  "sequence_order": [
+    "01_Spear_Shield_Guard_Attack",
+    "02_Chariot_Two_Horse_Archer_Movement",
+    "03_Spear_Shield_Hit_Fall",
+    "04_Chariot_Destruction_Horses_Fall_Archer_Sword",
+    "05_Elephant_Rider_Spear_Attack",
+    "06_Elephant_Rider_Hit_Fall",
+    "07_Elephant_Rider_Charge_Defeat",
+    "08_Riderless_Elephant_Charge_Defeat"
+  ],
+  "notes": [
+    "All eight batches were approved/locked by the user in conversation.",
+    "The revised chariot destruction batch replaces the earlier incomplete version.",
+    "Background removal is an automated cleanup of checkerboard-backed generated sheets; inspect edges in engine before release.",
+    "This package includes ordered frames and per-batch GIF/contact-sheet previews."
+  ]
+}

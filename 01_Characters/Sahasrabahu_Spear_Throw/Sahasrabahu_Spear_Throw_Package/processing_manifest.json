@@ -1,0 +1,126 @@
+{
+  "status": "six_frames_locked_pending_final_qa",
+  "approved_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "candidate_frames": [],
+  "processing": {
+    "approved_frames/frame03_strike.png": {
+      "source": "a_highly_detailed_hyper_realistic_richly_rendere.png",
+      "bbox": [
+        40,
+        21,
+        1169,
+        1204
+      ],
+      "scaled_subject": [
+        1136,
+        1190
+      ],
+      "canvas": [
+        1400,
+        1400
+      ],
+      "foot_baseline_y": 1328
+    },
+    "approved_frames/frame04_release.png": {
+      "source": "a_highly_detailed_vibrant_illustration_on_a_solid.png",
+      "bbox": [
+        45,
+        17,
+        1138,
+        1208
+      ],
+      "scaled_subject": [
+        1092,
+        1190
+      ],
+      "canvas": [
+        1400,
+        1400
+      ],
+      "foot_baseline_y": 1328
+    },
+    "approved_frames/frame05_follow_through.png": {
+      "source": "a_highly_detailed_vibrant_digital_illustration_of.png",
+      "bbox": [
+        37,
+        16,
+        1138,
+        1210
+      ],
+      "scaled_subject": [
+        1097,
+        1190
+      ],
+      "canvas": [
+        1400,
+        1400
+      ],
+      "foot_baseline_y": 1328
+    },
+    "approved_frames/frame06_recovery.png": {
+      "source": "a_detailed_high_contrast_highly_detailed_digital.png",
+      "bbox": [
+        68,
+        17,
+        1020,
+        1206
+      ],
+      "scaled_subject": [
+        953,
+        1190
+      ],
+      "canvas": [
+        1400,
+        1400
+      ],
+      "foot_baseline_y": 1328
+    },
+    "approved_frames/frame01_ready.png": {
+      "source": "a_highly_detailed_vivid_digital_illustration_on_a.png",
+      "bbox": [
+        138,
+        29,
+        991,
+        1210
+      ],
+      "scaled_subject": [
+        860,
+        1190
+      ],
+      "canvas": [
+        1400,
+        1400
+      ],
+      "foot_baseline_y": 1328
+    },
+    "approved_frames/frame02_windup.png": {
+      "source": "a_highly_detailed_realistic_digital_illustration.png",
+      "bbox": [
+        16,
+        21,
+        981,
+        1209
+      ],
+      "scaled_subject": [
+        967,
+        1190
+      ],
+      "canvas": [
+        1400,
+        1400
+      ],
+      "foot_baseline_y": 1328
+    }
+  },
+  "user_approval": {
+    "frames_1_and_2": "explicitly locked by user in current conversation",
+    "frames_3_to_6": "previously explicitly locked by user"
+  }
+}

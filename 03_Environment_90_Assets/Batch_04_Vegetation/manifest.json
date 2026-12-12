@@ -1,0 +1,197 @@
+{
+  "batch": "Batch_04_Vegetation",
+  "title": "Vegetation",
+  "status": "LOCKED",
+  "asset_count": 9,
+  "assets": [
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "01_leafy_bush.png",
+      "path": "Batch_04_Vegetation/01_leafy_bush.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        63,
+        109,
+        448,
+        402
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "285035e3c8b3d1f776aabdc3ee8fc2a77cb26894057d5becece9857af9024940"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "02_thorny_bush.png",
+      "path": "Batch_04_Vegetation/02_thorny_bush.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        56,
+        110,
+        455,
+        401
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "6ae99ec1082ef9f6f6d4784f4b0ef728c0b52f51bcd32e983bf355a1d8779a49"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "03_lush_grass_tuft.png",
+      "path": "Batch_04_Vegetation/03_lush_grass_tuft.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        103,
+        457,
+        408
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "2c7bc19687660fba2807d60f9232c8e3db045f841cb76d08494607c3ad3d7c43"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "04_dry_grass_tuft.png",
+      "path": "Batch_04_Vegetation/04_dry_grass_tuft.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        61,
+        106,
+        450,
+        406
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "10a67d58d37c70f3a90645a1a48e35c384234e8700f13ea08969792ba5766698"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "05_crop_patch.png",
+      "path": "Batch_04_Vegetation/05_crop_patch.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        57,
+        81,
+        455,
+        431
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "ec612abdbfe006059aa77cee9902a77d08c571aaabca7282db75aa8c1b29e623"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "06_golden_grain.png",
+      "path": "Batch_04_Vegetation/06_golden_grain.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        60,
+        92,
+        452,
+        419
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9ab02e59ea27228cf40770fc1f910088e8c7901e511f57b82d392c4816cdae80"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "07_flowering_shrub.png",
+      "path": "Batch_04_Vegetation/07_flowering_shrub.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        61,
+        114,
+        451,
+        398
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "de6dafbf54c224d25cbfb4c7033f565fd6907d3497ad0b7db961bcad3cd08369"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "08_river_reeds_cattails.png",
+      "path": "Batch_04_Vegetation/08_river_reeds_cattails.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        59,
+        80,
+        452,
+        432
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "a9fa632d91cd9eee336d846c542c3df54ec9b9070a682a965f64ac088c26543d"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "09_lotus_water_plants.png",
+      "path": "Batch_04_Vegetation/09_lotus_water_plants.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        58,
+        105,
+        454,
+        406
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "75f838d32782537196b1c0fa333de9db3d217cc60789905608b8383e5cac0479"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "archive_integrity": "PASS",
+  "asset_count": 90,
+  "batch_count": 10,
+  "decode_check": "PASS",
+  "dimensions_and_mode": "PASS: all 90 PNGs are 512x512 RGBA",
+  "alpha_check": "PASS: all assets contain transparency",
+  "replacement_assets": {
+    "Batch 5": [
+      "02_large_thatched_mud_house.png",
+      "03_tiled_roof_family_house.png",
+      "08_open_cattle_shelter.png"
+    ],
+    "Batch 6": [
+      "06_thatched_barn.png"
+    ]
+  },
+  "Batch_5_08_note": "Replaced with empty shelter (no animals) to preserve environment rule; checkerboard background removed by border-connected neutral flood segmentation.",
+  "approval": "User approved four replacements; all 10 environment batches previously approved.",
+  "not_tested": [
+    "Game-engine runtime",
+    "collision geometry",
+    "atlas packing",
+    "in-game scale calibration",
+    "seamless tiling across all ground tiles"
+  ],
+  "archive_file_count": 125,
+  "png_count_in_archive": 90
+}

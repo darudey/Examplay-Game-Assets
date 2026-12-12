@@ -1,0 +1,197 @@
+{
+  "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+  "title": "Damaged and Destroyed Variants",
+  "status": "LOCKED",
+  "asset_count": 9,
+  "assets": [
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "01_cracked_thatched_mud_hut.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/01_cracked_thatched_mud_hut.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        56,
+        86,
+        456,
+        425
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "5d7aa0bc5c8fbb4b46af5618ab388859b94c1acad20ad5c75389cad0a72a216c"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "02_collapsed_thatched_shelter.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/02_collapsed_thatched_shelter.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        50,
+        119,
+        461,
+        392
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "c1ed4e6f48700b35bace846e5acb815ca1a44ae39aecd24ec7d30e6ef7341a42"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "03_damaged_tiled_roof_house.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/03_damaged_tiled_roof_house.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        48,
+        87,
+        464,
+        425
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "98ac3249e17f972074095e1ebb9ba2519cb20f84d2fc48c3c628fc6b33e34a93"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "04_broken_mud_boundary_wall.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/04_broken_mud_boundary_wall.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        49,
+        126,
+        463,
+        385
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "b5cd702416ab1cf5cb379147813dc0e115ca4478834704e293af49a9f1340cfe"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "05_shattered_village_gate.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/05_shattered_village_gate.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        49,
+        85,
+        462,
+        426
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "98a593d1e4b0d8bc016751a94f2331ce45ce117f92a24cb681af61c0e5ae40d7"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "06_burnt_collapsed_barn.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/06_burnt_collapsed_barn.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        94,
+        465,
+        417
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "687a8da91e7ede07f3a6b1aaa009d91984764e37e80118f7c1ab392f1b8c029e"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "07_stone_rubble_and_carved_fragment.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/07_stone_rubble_and_carved_fragment.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        52,
+        105,
+        459,
+        406
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "bc053e1e585e465677310775019c933a093e4b990b02a50f909a0db86416907a"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "08_roof_tiles_and_beams_debris.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/08_roof_tiles_and_beams_debris.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        149,
+        457,
+        363
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9acc71ad4fcedefa8b87f01a1552e8a34053aad0ca3328cc4d95c51b8ceaf37f"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "09_destroyed_wooden_cart.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/09_destroyed_wooden_cart.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        57,
+        99,
+        454,
+        413
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "589d4eec278560e45bcd3c437be4893a193dbdc54c4dac720e2f5757c5f909a1"
+    }
+  ]
+}

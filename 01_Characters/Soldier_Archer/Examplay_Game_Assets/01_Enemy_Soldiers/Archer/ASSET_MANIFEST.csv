@@ -1,0 +1,7 @@
+filename,character,action,frame,width,height,format,color_mode,alpha,notes
+soldier_archer_idle_01.png,enemy_archer,idle,01,512,512,PNG,RGBA,yes,standing guard pose
+soldier_archer_idle_02.png,enemy_archer,idle,02,512,512,PNG,RGBA,yes,breathing-out variation
+soldier_archer_draw_01.png,enemy_archer,draw,01,512,512,PNG,RGBA,yes,arrow draw pose
+soldier_archer_release_01.png,enemy_archer,release,01,512,512,PNG,RGBA,yes,arrow release pose
+soldier_archer_hit_01.png,enemy_archer,hit,01,512,512,PNG,RGBA,yes,backward hit reaction
+soldier_archer_fall_01.png,enemy_archer,fall,01,512,512,PNG,RGBA,yes,knockdown pose

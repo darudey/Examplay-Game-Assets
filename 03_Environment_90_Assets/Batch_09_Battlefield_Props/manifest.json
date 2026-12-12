@@ -1,0 +1,197 @@
+{
+  "batch": "Batch_09_Battlefield_Props",
+  "title": "Battlefield Props",
+  "status": "LOCKED",
+  "asset_count": 9,
+  "assets": [
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "01_spiked_wooden_barricade.png",
+      "path": "Batch_09_Battlefield_Props/01_spiked_wooden_barricade.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        87,
+        457,
+        425
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "fe55d2a0651893414b0f2668af22e6a9597650c848d81f79ae171909bca7ad37"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "02_woven_defensive_palisade.png",
+      "path": "Batch_09_Battlefield_Props/02_woven_defensive_palisade.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        53,
+        99,
+        459,
+        413
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "7b09498fcd8c4bae3487cc83d58c990cf9f2643c8ec69e2116f990fd1fd4c1af"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "03_wooden_watchtower.png",
+      "path": "Batch_09_Battlefield_Props/03_wooden_watchtower.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        80,
+        55,
+        432,
+        457
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "24379f49b9a9e8392f54d26c81ffa362c186c1695a88d721b76f814920f48d2f"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "04_battle_shields.png",
+      "path": "Batch_09_Battlefield_Props/04_battle_shields.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        92,
+        465,
+        419
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "342caf7e429044447523c933e597dd4fd7d928928716bf792ed2f1d0d7652f2d"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "05_spears_and_arrow_quiver.png",
+      "path": "Batch_09_Battlefield_Props/05_spears_and_arrow_quiver.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        63,
+        465,
+        449
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9b90d402ce6c8177a8d21c365f080aeff3a1ef7d21e2b377561b1be3e9d998ab"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "06_broken_battle_cart.png",
+      "path": "Batch_09_Battlefield_Props/06_broken_battle_cart.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        113,
+        465,
+        399
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "0c5a969d291b8a38cbc1942e4af258e6a36238af6ffd178ba410cbd86fb75ae2"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "07_destroyed_village_gate.png",
+      "path": "Batch_09_Battlefield_Props/07_destroyed_village_gate.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        84,
+        464,
+        427
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "7f2962b4233499ad987a1e0f616535912a3522166b78eabe7bc5be8204349896"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "08_wheeled_stone_catapult.png",
+      "path": "Batch_09_Battlefield_Props/08_wheeled_stone_catapult.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        51,
+        73,
+        460,
+        438
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "7019cefdd7b366bf71b49b19f721fbdf804aeb30e13f6cc4168d648cce14a12e"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "09_battlefield_debris_banner.png",
+      "path": "Batch_09_Battlefield_Props/09_battlefield_debris_banner.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        102,
+        465,
+        409
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "a5139ba5b6e04fafe5929a8e7883164c3ee57708811fa63da6e22050806079fe"
+    }
+  ]
+}

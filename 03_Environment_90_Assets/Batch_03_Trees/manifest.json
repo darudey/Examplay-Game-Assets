@@ -1,0 +1,197 @@
+{
+  "batch": "Batch_03_Trees",
+  "title": "Trees",
+  "status": "LOCKED",
+  "asset_count": 9,
+  "assets": [
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "01_banyan_tree.png",
+      "path": "Batch_03_Trees/01_banyan_tree.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        43,
+        68,
+        468,
+        443
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "14cc05347388bb60f9da452ecb6a4c5e5ba1394b1c05d308050094317232370e"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "02_neem_tree.png",
+      "path": "Batch_03_Trees/02_neem_tree.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        22,
+        21,
+        489,
+        491
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "2f50a96d5ce467b4819f98484841777b5b958f1ee14377577e32c261b98310ce"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "03_date_palm.png",
+      "path": "Batch_03_Trees/03_date_palm.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        114,
+        63,
+        397,
+        449
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "d7d3ed1910e3fafe5859221eedee023352676041b352185d4468710868719a72"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "04_coconut_palm.png",
+      "path": "Batch_03_Trees/04_coconut_palm.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        97,
+        67,
+        414,
+        444
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "6044b3fb5d04c53afca0edb530e9c7363048aca2034ed2894fa7d62ebe8f3ab6"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "05_mango_tree.png",
+      "path": "Batch_03_Trees/05_mango_tree.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        53,
+        79,
+        459,
+        433
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "54e91803cb7bfcdbe577ccc00dcda2927506c36fdde287a8be954b28490cb7d3"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "06_young_sapling.png",
+      "path": "Batch_03_Trees/06_young_sapling.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        139,
+        96,
+        372,
+        416
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "1122620dfade727176d3eda690aa7593e307b72ca40bf32503ec12036ecfba5c"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "07_leafless_tree.png",
+      "path": "Batch_03_Trees/07_leafless_tree.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        65,
+        70,
+        446,
+        441
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "392253d2f5817eef3d66754c4778e7b1b58b6530e0e273995d391b22d2730649"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "08_flame_of_the_forest.png",
+      "path": "Batch_03_Trees/08_flame_of_the_forest.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        37,
+        69,
+        475,
+        442
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "63ca6333cb49f59675b5d544f35094e2fe57bd79ff8e5df2a91fe0f73c1d4daa"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "09_round_shade_tree.png",
+      "path": "Batch_03_Trees/09_round_shade_tree.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        83,
+        69,
+        429,
+        443
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "e69a214535d0f156ccbb1a24191dc964205f0a9235b35a912548f68a29555ad2"
+    }
+  ]
+}

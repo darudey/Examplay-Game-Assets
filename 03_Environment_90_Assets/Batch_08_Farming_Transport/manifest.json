@@ -1,0 +1,197 @@
+{
+  "batch": "Batch_08_Farming_Transport",
+  "title": "Farming and Transport",
+  "status": "LOCKED",
+  "asset_count": 9,
+  "assets": [
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "01_wooden_handcart.png",
+      "path": "Batch_08_Farming_Transport/01_wooden_handcart.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        50,
+        108,
+        462,
+        404
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "564e99b952f0f2bd48557bcf61ca9e6b1367e1e9687bc2f76bcd4db2d351add5"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "02_wooden_harvest_cart.png",
+      "path": "Batch_08_Farming_Transport/02_wooden_harvest_cart.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        51,
+        97,
+        460,
+        415
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "193896700a8cc7f8155547254f8e85cd261014a3f591659a7c0cd5c3b1f13ef8"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "03_wooden_plough.png",
+      "path": "Batch_08_Farming_Transport/03_wooden_plough.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        71,
+        109,
+        441,
+        403
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "f0a8aaffc4eab1ea8e4b3150a63213bfba678cebc7ba55bf99d4e5fde7ae3738"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "04_spade_shovel_and_fork.png",
+      "path": "Batch_08_Farming_Transport/04_spade_shovel_and_fork.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        84,
+        75,
+        427,
+        437
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "e6ed8b118378dadc7dfdc1008a9d4ed92a897cb03aa5787b0dd5f20f292a31c9"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "05_sickles_and_wheat_bundle.png",
+      "path": "Batch_08_Farming_Transport/05_sickles_and_wheat_bundle.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        66,
+        103,
+        445,
+        409
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "eca8df1a0f00b9aa1a0cdda67a4285799e3b32c12f64cf0430038caed00c7734"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "06_wooden_rope_harness.png",
+      "path": "Batch_08_Farming_Transport/06_wooden_rope_harness.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        96,
+        458,
+        415
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "3b2c6130ffeebd2c811862e1e68763f6dd9e202dfdf1afd091d7a2ae3e3d7ccf"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "07_haystack.png",
+      "path": "Batch_08_Farming_Transport/07_haystack.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        61,
+        71,
+        450,
+        440
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "34746485d736902bf1e4c5e8a6755cba7a7ba717eb6c0bebd88dde3aaf08b7f5"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "08_firewood_and_log_pile.png",
+      "path": "Batch_08_Farming_Transport/08_firewood_and_log_pile.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        60,
+        115,
+        451,
+        397
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "0247c7874a09c9c27b807f81c67b0b1f7f98b6e5900e351e4c7db403032c7eea"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "09_woven_grain_baskets.png",
+      "path": "Batch_08_Farming_Transport/09_woven_grain_baskets.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        90,
+        465,
+        422
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "dc39feb033e279cf2518e0f52ce9fc30f5320e727f20cda8349bb990b04167f1"
+    }
+  ]
+}

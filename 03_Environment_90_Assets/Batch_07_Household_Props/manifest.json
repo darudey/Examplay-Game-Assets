@@ -1,0 +1,197 @@
+{
+  "batch": "Batch_07_Household_Props",
+  "title": "Household Props",
+  "status": "LOCKED",
+  "asset_count": 9,
+  "assets": [
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "01_terracotta_water_jar.png",
+      "path": "Batch_07_Household_Props/01_terracotta_water_jar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        82,
+        90,
+        430,
+        422
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "785b864203f83fa85cfb786c0b19d77c2ec6c020aaae0c15ed30faeac2829fe5"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "02_cooking_pots_and_hearth.png",
+      "path": "Batch_07_Household_Props/02_cooking_pots_and_hearth.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        106,
+        458,
+        406
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "719d4ec655ae3ec5893194f1112429da787526a66dacb532d9b1c5f2102eba50"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "03_woven_basket.png",
+      "path": "Batch_07_Household_Props/03_woven_basket.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        76,
+        115,
+        435,
+        396
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "cf8a53aee807ff00416cf63988544e4b796570364ee803496e2c8e00f0e654f7"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "04_lidded_woven_storage_jar.png",
+      "path": "Batch_07_Household_Props/04_lidded_woven_storage_jar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        88,
+        78,
+        424,
+        433
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "f7bbc1fd923466484ea5ea80801ac07e8ce6c7b8d8c42cf51e2a06c4f72829d7"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "05_wooden_barrel.png",
+      "path": "Batch_07_Household_Props/05_wooden_barrel.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        93,
+        84,
+        419,
+        428
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "6806e7d08f00961bb30a21cd87afaef6ab649e22dc6d9c65cdce084e7d14a939"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "06_bronze_oil_lamp.png",
+      "path": "Batch_07_Household_Props/06_bronze_oil_lamp.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        119,
+        93,
+        392,
+        419
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "b1f113047e8d476951910a9e67eebe2c250c2ad44a558e4ad66f7a1332d0df48"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "07_wooden_table_and_stool.png",
+      "path": "Batch_07_Household_Props/07_wooden_table_and_stool.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        98,
+        458,
+        414
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "c8f88a98f37049b9d08c60b344f2b5aa9418a43fac27bd88642caac6f83a3868"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "08_grain_sacks_and_straw.png",
+      "path": "Batch_07_Household_Props/08_grain_sacks_and_straw.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        49,
+        82,
+        462,
+        430
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "cb4ce47a62fc5a42f816d79a33f76016eed04f89c6ebc7d3883e5f4bf8a46690"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "09_wooden_storage_chest.png",
+      "path": "Batch_07_Household_Props/09_wooden_storage_chest.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        56,
+        117,
+        455,
+        395
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "37503211a9f609ad305885201f5534a88acf61d81cdd9ca49c0fc15f2f144f29"
+    }
+  ]
+}

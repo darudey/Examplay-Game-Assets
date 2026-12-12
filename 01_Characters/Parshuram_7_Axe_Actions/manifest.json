@@ -1,0 +1,258 @@
+{
+  "title": "Parshuram \u2014 All Locked Axe Actions",
+  "status": "7 actions; 6 frames each; 42 locked frames",
+  "actions": [
+    {
+      "action": "Horizontal Sweep",
+      "frames": [
+        {
+          "frame": 1,
+          "file": "Horizontal_Sweep/approved_frames/frame01_ready_original.png",
+          "status": "locked"
+        },
+        {
+          "frame": 2,
+          "file": "Horizontal_Sweep/approved_frames/frame02_windup_original.png",
+          "status": "locked"
+        },
+        {
+          "frame": 3,
+          "file": "Horizontal_Sweep/approved_frames/frame03_spin_and_swing.png",
+          "status": "locked"
+        },
+        {
+          "frame": 4,
+          "file": "Horizontal_Sweep/approved_frames/frame04_sweep_peak.png",
+          "status": "locked"
+        },
+        {
+          "frame": 5,
+          "file": "Horizontal_Sweep/approved_frames/frame05_follow_through.png",
+          "status": "locked"
+        },
+        {
+          "frame": 6,
+          "file": "Horizontal_Sweep/approved_frames/frame06_recovery.png",
+          "status": "locked"
+        }
+      ],
+      "source_package": "Parshuram_Horizontal_Sweep_Package_v2.zip"
+    },
+    {
+      "action": "Overhead Chop",
+      "frames": [
+        {
+          "frame": 1,
+          "file": "Overhead_Chop_Frame_01_Ready.png",
+          "status": "locked"
+        },
+        {
+          "frame": 2,
+          "file": "Overhead_Chop_Frame_02_Raise.png",
+          "status": "locked"
+        },
+        {
+          "frame": 3,
+          "file": "Overhead_Chop_Frame_03_Overhead_Peak.png",
+          "status": "locked"
+        },
+        {
+          "frame": 4,
+          "file": "Overhead_Chop_Frame_04_Chop_Impact.png",
+          "status": "locked"
+        },
+        {
+          "frame": 5,
+          "file": "Overhead_Chop_Frame_05_Follow_Through.png",
+          "status": "locked"
+        },
+        {
+          "frame": 6,
+          "file": "Overhead_Chop_Frame_06_Recovery.png",
+          "status": "locked"
+        }
+      ],
+      "source_package": "Parshuram_Overhead_Chop_6_Frame_Batch_LOCKED.zip"
+    },
+    {
+      "action": "Rising Slash",
+      "frames": [
+        {
+          "frame": 1,
+          "file": "Rising_Slash_Frame_01_Ready.png",
+          "status": "locked"
+        },
+        {
+          "frame": 2,
+          "file": "Rising_Slash_Frame_02_WindUp.png",
+          "status": "locked"
+        },
+        {
+          "frame": 3,
+          "file": "Rising_Slash_Frame_03_Strike_Upward.png",
+          "status": "locked"
+        },
+        {
+          "frame": 4,
+          "file": "Rising_Slash_Frame_04_Impact.png",
+          "status": "locked"
+        },
+        {
+          "frame": 5,
+          "file": "Rising_Slash_Frame_05_FollowThrough.png",
+          "status": "locked"
+        },
+        {
+          "frame": 6,
+          "file": "Rising_Slash_Frame_06_Recovery.png",
+          "status": "locked"
+        }
+      ],
+      "source_package": "Parshuram_Rising_Slash_6_Frame_Batch_LOCKED.zip"
+    },
+    {
+      "action": "Spin Attack",
+      "frames": [
+        {
+          "frame": 1,
+          "file": "Spin_Attack_Frame_01_Ready.png",
+          "status": "locked"
+        },
+        {
+          "frame": 2,
+          "file": "Spin_Attack_Frame_02_Start_Spin.png",
+          "status": "locked"
+        },
+        {
+          "frame": 3,
+          "file": "Spin_Attack_Frame_03_Mid_Spin_Back.png",
+          "status": "locked"
+        },
+        {
+          "frame": 4,
+          "file": "Spin_Attack_Frame_04_Spin_Side.png",
+          "status": "locked"
+        },
+        {
+          "frame": 5,
+          "file": "Spin_Attack_Frame_05_Completing_Spin.png",
+          "status": "locked"
+        },
+        {
+          "frame": 6,
+          "file": "Spin_Attack_Frame_06_Recovery.png",
+          "status": "locked"
+        }
+      ],
+      "source_package": "Parshuram_Spin_Attack_6_Frame_Batch_LOCKED.zip"
+    },
+    {
+      "action": "Lunge Thrust",
+      "frames": [
+        {
+          "frame": 1,
+          "file": "Lunge_Thrust_Frame_01_Ready.png",
+          "status": "locked"
+        },
+        {
+          "frame": 2,
+          "file": "Lunge_Thrust_Frame_02_Forward_Step.png",
+          "status": "locked"
+        },
+        {
+          "frame": 3,
+          "file": "Lunge_Thrust_Frame_03_Lunge.png",
+          "status": "locked"
+        },
+        {
+          "frame": 4,
+          "file": "Lunge_Thrust_Frame_04_Thrust_Impact.png",
+          "status": "locked"
+        },
+        {
+          "frame": 5,
+          "file": "Lunge_Thrust_Frame_05_Follow_Through.png",
+          "status": "locked"
+        },
+        {
+          "frame": 6,
+          "file": "Lunge_Thrust_Frame_06_Recovery.png",
+          "status": "locked"
+        }
+      ],
+      "source_package": "Parshuram_Lunge_Thrust_6_Frame_Batch_LOCKED.zip"
+    },
+    {
+      "action": "Jump Strike",
+      "frames": [
+        {
+          "frame": 1,
+          "file": "Jump_Strike_Frame_01_Ready.png",
+          "status": "locked"
+        },
+        {
+          "frame": 2,
+          "file": "Jump_Strike_Frame_02_Crouch_Preload.png",
+          "status": "locked"
+        },
+        {
+          "frame": 3,
+          "file": "Jump_Strike_Frame_03_Takeoff.png",
+          "status": "locked"
+        },
+        {
+          "frame": 4,
+          "file": "Jump_Strike_Frame_04_Airborne_Apex.png",
+          "status": "locked"
+        },
+        {
+          "frame": 5,
+          "file": "Jump_Strike_Frame_05_Descending_Strike.png",
+          "status": "locked"
+        },
+        {
+          "frame": 6,
+          "file": "Jump_Strike_Frame_06_Landing_Impact.png",
+          "status": "locked"
+        }
+      ],
+      "source_package": "Parshuram_Jump_Strike_6_Frame_Batch_LOCKED.zip"
+    },
+    {
+      "action": "Ground Slam",
+      "frames": [
+        {
+          "frame": 1,
+          "file": "Ground_Slam_Frame_01_Ready.png",
+          "status": "locked"
+        },
+        {
+          "frame": 2,
+          "file": "Ground_Slam_Frame_02_Lift.png",
+          "status": "locked"
+        },
+        {
+          "frame": 3,
+          "file": "Ground_Slam_Frame_03_Overhead_Peak.png",
+          "status": "locked"
+        },
+        {
+          "frame": 4,
+          "file": "Ground_Slam_Frame_04_Descending_Swing.png",
+          "status": "locked"
+        },
+        {
+          "frame": 5,
+          "file": "Ground_Slam_Frame_05_Ground_Impact.png",
+          "status": "locked"
+        },
+        {
+          "frame": 6,
+          "file": "Ground_Slam_Frame_06_Recovery_Hold.png",
+          "status": "locked"
+        }
+      ],
+      "source_package": "Parshuram_Ground_Slam_6_Frame_Batch_LOCKED.zip"
+    }
+  ]
+}

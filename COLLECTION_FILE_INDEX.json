@@ -1,0 +1,1402 @@
+[
+  {
+    "path": "01_Characters/Overview/Examplay_All_Locked_Assets_Overview.jpg",
+    "bytes": 649839,
+    "type": ".jpg"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/CONTACT_SHEET.jpg",
+    "bytes": 751488,
+    "type": ".jpg"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Ground_Slam/Ground_Slam_Frame_01_Ready.png",
+    "bytes": 278512,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Ground_Slam/Ground_Slam_Frame_02_Lift.png",
+    "bytes": 291542,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Ground_Slam/Ground_Slam_Frame_03_Overhead_Peak.png",
+    "bytes": 301127,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Ground_Slam/Ground_Slam_Frame_04_Descending_Swing.png",
+    "bytes": 315544,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Ground_Slam/Ground_Slam_Frame_05_Ground_Impact.png",
+    "bytes": 325457,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Ground_Slam/Ground_Slam_Frame_06_Recovery_Hold.png",
+    "bytes": 304165,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Horizontal_Sweep/frame01_ready_original.png",
+    "bytes": 21906,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Horizontal_Sweep/frame02_windup_original.png",
+    "bytes": 18740,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Horizontal_Sweep/frame03_spin_and_swing.png",
+    "bytes": 1792727,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Horizontal_Sweep/frame04_sweep_peak.png",
+    "bytes": 1662364,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Horizontal_Sweep/frame05_follow_through.png",
+    "bytes": 1633265,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Horizontal_Sweep/frame06_recovery.png",
+    "bytes": 1778153,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Jump_Strike/Jump_Strike_Frame_01_Ready.png",
+    "bytes": 276534,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Jump_Strike/Jump_Strike_Frame_02_Crouch_Preload.png",
+    "bytes": 273045,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Jump_Strike/Jump_Strike_Frame_03_Takeoff.png",
+    "bytes": 275371,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Jump_Strike/Jump_Strike_Frame_04_Airborne_Apex.png",
+    "bytes": 263192,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Jump_Strike/Jump_Strike_Frame_05_Descending_Strike.png",
+    "bytes": 297987,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Jump_Strike/Jump_Strike_Frame_06_Landing_Impact.png",
+    "bytes": 288049,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Lunge_Thrust/Lunge_Thrust_Frame_01_Ready.png",
+    "bytes": 211296,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Lunge_Thrust/Lunge_Thrust_Frame_02_Forward_Step.png",
+    "bytes": 223192,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Lunge_Thrust/Lunge_Thrust_Frame_03_Lunge.png",
+    "bytes": 200532,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Lunge_Thrust/Lunge_Thrust_Frame_04_Thrust_Impact.png",
+    "bytes": 218084,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Lunge_Thrust/Lunge_Thrust_Frame_05_Follow_Through.png",
+    "bytes": 223961,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Lunge_Thrust/Lunge_Thrust_Frame_06_Recovery.png",
+    "bytes": 194265,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Overhead_Chop/Overhead_Chop_Frame_01_Ready.png",
+    "bytes": 280318,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Overhead_Chop/Overhead_Chop_Frame_02_Raise.png",
+    "bytes": 280850,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Overhead_Chop/Overhead_Chop_Frame_03_Overhead_Peak.png",
+    "bytes": 295588,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Overhead_Chop/Overhead_Chop_Frame_04_Chop_Impact.png",
+    "bytes": 283244,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Overhead_Chop/Overhead_Chop_Frame_05_Follow_Through.png",
+    "bytes": 282120,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Overhead_Chop/Overhead_Chop_Frame_06_Recovery.png",
+    "bytes": 280511,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/README.txt",
+    "bytes": 308,
+    "type": ".txt"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Rising_Slash/Rising_Slash_Frame_01_Ready.png",
+    "bytes": 271245,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Rising_Slash/Rising_Slash_Frame_02_WindUp.png",
+    "bytes": 259612,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Rising_Slash/Rising_Slash_Frame_03_Strike_Upward.png",
+    "bytes": 278162,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Rising_Slash/Rising_Slash_Frame_04_Impact.png",
+    "bytes": 293649,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Rising_Slash/Rising_Slash_Frame_05_FollowThrough.png",
+    "bytes": 255706,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Rising_Slash/Rising_Slash_Frame_06_Recovery.png",
+    "bytes": 268929,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Spin_Attack/Spin_Attack_Frame_01_Ready.png",
+    "bytes": 279720,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Spin_Attack/Spin_Attack_Frame_02_Start_Spin.png",
+    "bytes": 290602,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Spin_Attack/Spin_Attack_Frame_03_Mid_Spin_Back.png",
+    "bytes": 294322,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Spin_Attack/Spin_Attack_Frame_04_Spin_Side.png",
+    "bytes": 297664,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Spin_Attack/Spin_Attack_Frame_05_Completing_Spin.png",
+    "bytes": 308277,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/Spin_Attack/Spin_Attack_Frame_06_Recovery.png",
+    "bytes": 281417,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Parshuram_7_Axe_Actions/manifest.json",
+    "bytes": 6717,
+    "type": ".json"
+  },
+  {
+    "path": "01_Characters/README_LOCKED_ASSETS.txt",
+    "bytes": 858,
+    "type": ".txt"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/README.txt",
+    "bytes": 952,
+    "type": ".txt"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/frames/frame_01.png",
+    "bytes": 557680,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/frames/frame_02.png",
+    "bytes": 567756,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/frames/frame_03.png",
+    "bytes": 522477,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/frames/frame_04.png",
+    "bytes": 589886,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/frames/frame_05.png",
+    "bytes": 551005,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/frames/frame_06.png",
+    "bytes": 544074,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/frames/frame_07.png",
+    "bytes": 514579,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/frames/frame_08.png",
+    "bytes": 534898,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/manifest.json",
+    "bytes": 487,
+    "type": ".json"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/previews/eight_pose_contact_sheet.jpg",
+    "bytes": 365344,
+    "type": ".jpg"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/previews/eight_pose_preview.gif",
+    "bytes": 1074760,
+    "type": ".gif"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Multi_Sword_Slash/Sahasrabahu_Multi_Sword_Slash_FINAL/previews/eight_pose_sprite_sheet_4x2.png",
+    "bytes": 4388355,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Spear_Throw/Sahasrabahu_Spear_Throw_Package/README.txt",
+    "bytes": 1138,
+    "type": ".txt"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Spear_Throw/Sahasrabahu_Spear_Throw_Package/approved_frames/frame01_ready.png",
+    "bytes": 1289686,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Spear_Throw/Sahasrabahu_Spear_Throw_Package/approved_frames/frame02_windup.png",
+    "bytes": 1283316,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Spear_Throw/Sahasrabahu_Spear_Throw_Package/approved_frames/frame03_strike.png",
+    "bytes": 1328991,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Spear_Throw/Sahasrabahu_Spear_Throw_Package/approved_frames/frame04_release.png",
+    "bytes": 1309604,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Spear_Throw/Sahasrabahu_Spear_Throw_Package/approved_frames/frame05_follow_through.png",
+    "bytes": 1297128,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Spear_Throw/Sahasrabahu_Spear_Throw_Package/approved_frames/frame06_recovery.png",
+    "bytes": 1259678,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Spear_Throw/Sahasrabahu_Spear_Throw_Package/previews/frame_contact_sheet.jpg",
+    "bytes": 209512,
+    "type": ".jpg"
+  },
+  {
+    "path": "01_Characters/Sahasrabahu_Spear_Throw/Sahasrabahu_Spear_Throw_Package/processing_manifest.json",
+    "bytes": 2410,
+    "type": ".json"
+  },
+  {
+    "path": "01_Characters/Soldier_Archer/Examplay_Game_Assets/01_Enemy_Soldiers/Archer/ASSET_MANIFEST.csv",
+    "bytes": 609,
+    "type": ".csv"
+  },
+  {
+    "path": "01_Characters/Soldier_Archer/Examplay_Game_Assets/01_Enemy_Soldiers/Archer/README.md",
+    "bytes": 775,
+    "type": ".md"
+  },
+  {
+    "path": "01_Characters/Soldier_Archer/Examplay_Game_Assets/01_Enemy_Soldiers/Archer/previews/contact_sheet.jpg",
+    "bytes": 128702,
+    "type": ".jpg"
+  },
+  {
+    "path": "01_Characters/Soldier_Archer/Examplay_Game_Assets/01_Enemy_Soldiers/Archer/sprites/soldier_archer_draw_01.png",
+    "bytes": 162623,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Soldier_Archer/Examplay_Game_Assets/01_Enemy_Soldiers/Archer/sprites/soldier_archer_fall_01.png",
+    "bytes": 139085,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Soldier_Archer/Examplay_Game_Assets/01_Enemy_Soldiers/Archer/sprites/soldier_archer_hit_01.png",
+    "bytes": 169755,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Soldier_Archer/Examplay_Game_Assets/01_Enemy_Soldiers/Archer/sprites/soldier_archer_idle_01.png",
+    "bytes": 141594,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Soldier_Archer/Examplay_Game_Assets/01_Enemy_Soldiers/Archer/sprites/soldier_archer_idle_02.png",
+    "bytes": 133086,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Soldier_Archer/Examplay_Game_Assets/01_Enemy_Soldiers/Archer/sprites/soldier_archer_release_01.png",
+    "bytes": 152947,
+    "type": ".png"
+  },
+  {
+    "path": "01_Characters/Soldier_Archer/Examplay_Game_Assets/01_Enemy_Soldiers/Archer/tools/battlefield_test.html",
+    "bytes": 1202899,
+    "type": ".html"
+  },
+  {
+    "path": "01_Characters/Soldier_Archer/Examplay_Game_Assets/README.md",
+    "bytes": 1166,
+    "type": ".md"
+  },
+  {
+    "path": "02_Soldier_Units/01_Spear_Shield_Guard_Attack/ANIMATION_PREVIEW.gif",
+    "bytes": 349085,
+    "type": ".gif"
+  },
+  {
+    "path": "02_Soldier_Units/01_Spear_Shield_Guard_Attack/CONTACT_SHEET.jpg",
+    "bytes": 237983,
+    "type": ".jpg"
+  },
+  {
+    "path": "02_Soldier_Units/01_Spear_Shield_Guard_Attack/README.txt",
+    "bytes": 200,
+    "type": ".txt"
+  },
+  {
+    "path": "02_Soldier_Units/01_Spear_Shield_Guard_Attack/frame_01.png",
+    "bytes": 352661,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/01_Spear_Shield_Guard_Attack/frame_02.png",
+    "bytes": 368585,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/01_Spear_Shield_Guard_Attack/frame_03.png",
+    "bytes": 366340,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/01_Spear_Shield_Guard_Attack/frame_04.png",
+    "bytes": 355506,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/01_Spear_Shield_Guard_Attack/frame_05.png",
+    "bytes": 349331,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/01_Spear_Shield_Guard_Attack/frame_06.png",
+    "bytes": 353571,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/02_Chariot_Two_Horse_Archer_Movement/ANIMATION_PREVIEW.gif",
+    "bytes": 429389,
+    "type": ".gif"
+  },
+  {
+    "path": "02_Soldier_Units/02_Chariot_Two_Horse_Archer_Movement/CONTACT_SHEET.jpg",
+    "bytes": 449576,
+    "type": ".jpg"
+  },
+  {
+    "path": "02_Soldier_Units/02_Chariot_Two_Horse_Archer_Movement/README.txt",
+    "bytes": 208,
+    "type": ".txt"
+  },
+  {
+    "path": "02_Soldier_Units/02_Chariot_Two_Horse_Archer_Movement/frame_01.png",
+    "bytes": 379620,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/02_Chariot_Two_Horse_Archer_Movement/frame_02.png",
+    "bytes": 377674,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/02_Chariot_Two_Horse_Archer_Movement/frame_03.png",
+    "bytes": 375399,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/02_Chariot_Two_Horse_Archer_Movement/frame_04.png",
+    "bytes": 374499,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/02_Chariot_Two_Horse_Archer_Movement/frame_05.png",
+    "bytes": 374337,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/02_Chariot_Two_Horse_Archer_Movement/frame_06.png",
+    "bytes": 376506,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/03_Spear_Shield_Hit_Fall/ANIMATION_PREVIEW.gif",
+    "bytes": 317318,
+    "type": ".gif"
+  },
+  {
+    "path": "02_Soldier_Units/03_Spear_Shield_Hit_Fall/CONTACT_SHEET.jpg",
+    "bytes": 311471,
+    "type": ".jpg"
+  },
+  {
+    "path": "02_Soldier_Units/03_Spear_Shield_Hit_Fall/README.txt",
+    "bytes": 196,
+    "type": ".txt"
+  },
+  {
+    "path": "02_Soldier_Units/03_Spear_Shield_Hit_Fall/frame_01.png",
+    "bytes": 284209,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/03_Spear_Shield_Hit_Fall/frame_02.png",
+    "bytes": 295709,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/03_Spear_Shield_Hit_Fall/frame_03.png",
+    "bytes": 291174,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/03_Spear_Shield_Hit_Fall/frame_04.png",
+    "bytes": 283743,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/03_Spear_Shield_Hit_Fall/frame_05.png",
+    "bytes": 236674,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/03_Spear_Shield_Hit_Fall/frame_06.png",
+    "bytes": 214830,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/04_Chariot_Destruction_Horses_Fall_Archer_Sword/ANIMATION_PREVIEW.gif",
+    "bytes": 622957,
+    "type": ".gif"
+  },
+  {
+    "path": "02_Soldier_Units/04_Chariot_Destruction_Horses_Fall_Archer_Sword/CONTACT_SHEET.jpg",
+    "bytes": 602283,
+    "type": ".jpg"
+  },
+  {
+    "path": "02_Soldier_Units/04_Chariot_Destruction_Horses_Fall_Archer_Sword/README.txt",
+    "bytes": 219,
+    "type": ".txt"
+  },
+  {
+    "path": "02_Soldier_Units/04_Chariot_Destruction_Horses_Fall_Archer_Sword/frame_01.png",
+    "bytes": 504067,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/04_Chariot_Destruction_Horses_Fall_Archer_Sword/frame_02.png",
+    "bytes": 457433,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/04_Chariot_Destruction_Horses_Fall_Archer_Sword/frame_03.png",
+    "bytes": 427941,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/04_Chariot_Destruction_Horses_Fall_Archer_Sword/frame_04.png",
+    "bytes": 561753,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/04_Chariot_Destruction_Horses_Fall_Archer_Sword/frame_05.png",
+    "bytes": 514745,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/04_Chariot_Destruction_Horses_Fall_Archer_Sword/frame_06.png",
+    "bytes": 496396,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/05_Elephant_Rider_Spear_Attack/ANIMATION_PREVIEW.gif",
+    "bytes": 465684,
+    "type": ".gif"
+  },
+  {
+    "path": "02_Soldier_Units/05_Elephant_Rider_Spear_Attack/CONTACT_SHEET.jpg",
+    "bytes": 443097,
+    "type": ".jpg"
+  },
+  {
+    "path": "02_Soldier_Units/05_Elephant_Rider_Spear_Attack/README.txt",
+    "bytes": 202,
+    "type": ".txt"
+  },
+  {
+    "path": "02_Soldier_Units/05_Elephant_Rider_Spear_Attack/frame_01.png",
+    "bytes": 393182,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/05_Elephant_Rider_Spear_Attack/frame_02.png",
+    "bytes": 395188,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/05_Elephant_Rider_Spear_Attack/frame_03.png",
+    "bytes": 397174,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/05_Elephant_Rider_Spear_Attack/frame_04.png",
+    "bytes": 408394,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/05_Elephant_Rider_Spear_Attack/frame_05.png",
+    "bytes": 411822,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/05_Elephant_Rider_Spear_Attack/frame_06.png",
+    "bytes": 408043,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/06_Elephant_Rider_Hit_Fall/ANIMATION_PREVIEW.gif",
+    "bytes": 513628,
+    "type": ".gif"
+  },
+  {
+    "path": "02_Soldier_Units/06_Elephant_Rider_Hit_Fall/CONTACT_SHEET.jpg",
+    "bytes": 509033,
+    "type": ".jpg"
+  },
+  {
+    "path": "02_Soldier_Units/06_Elephant_Rider_Hit_Fall/README.txt",
+    "bytes": 198,
+    "type": ".txt"
+  },
+  {
+    "path": "02_Soldier_Units/06_Elephant_Rider_Hit_Fall/frame_01.png",
+    "bytes": 416501,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/06_Elephant_Rider_Hit_Fall/frame_02.png",
+    "bytes": 432975,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/06_Elephant_Rider_Hit_Fall/frame_03.png",
+    "bytes": 426314,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/06_Elephant_Rider_Hit_Fall/frame_04.png",
+    "bytes": 449418,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/06_Elephant_Rider_Hit_Fall/frame_05.png",
+    "bytes": 432130,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/06_Elephant_Rider_Hit_Fall/frame_06.png",
+    "bytes": 437812,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/07_Elephant_Rider_Charge_Defeat/ANIMATION_PREVIEW.gif",
+    "bytes": 434720,
+    "type": ".gif"
+  },
+  {
+    "path": "02_Soldier_Units/07_Elephant_Rider_Charge_Defeat/CONTACT_SHEET.jpg",
+    "bytes": 444109,
+    "type": ".jpg"
+  },
+  {
+    "path": "02_Soldier_Units/07_Elephant_Rider_Charge_Defeat/README.txt",
+    "bytes": 203,
+    "type": ".txt"
+  },
+  {
+    "path": "02_Soldier_Units/07_Elephant_Rider_Charge_Defeat/frame_01.png",
+    "bytes": 395196,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/07_Elephant_Rider_Charge_Defeat/frame_02.png",
+    "bytes": 403312,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/07_Elephant_Rider_Charge_Defeat/frame_03.png",
+    "bytes": 409856,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/07_Elephant_Rider_Charge_Defeat/frame_04.png",
+    "bytes": 404577,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/07_Elephant_Rider_Charge_Defeat/frame_05.png",
+    "bytes": 393498,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/07_Elephant_Rider_Charge_Defeat/frame_06.png",
+    "bytes": 395875,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/08_Riderless_Elephant_Charge_Defeat/ANIMATION_PREVIEW.gif",
+    "bytes": 391412,
+    "type": ".gif"
+  },
+  {
+    "path": "02_Soldier_Units/08_Riderless_Elephant_Charge_Defeat/CONTACT_SHEET.jpg",
+    "bytes": 388010,
+    "type": ".jpg"
+  },
+  {
+    "path": "02_Soldier_Units/08_Riderless_Elephant_Charge_Defeat/README.txt",
+    "bytes": 207,
+    "type": ".txt"
+  },
+  {
+    "path": "02_Soldier_Units/08_Riderless_Elephant_Charge_Defeat/frame_01.png",
+    "bytes": 367022,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/08_Riderless_Elephant_Charge_Defeat/frame_02.png",
+    "bytes": 404167,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/08_Riderless_Elephant_Charge_Defeat/frame_03.png",
+    "bytes": 380178,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/08_Riderless_Elephant_Charge_Defeat/frame_04.png",
+    "bytes": 390306,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/08_Riderless_Elephant_Charge_Defeat/frame_05.png",
+    "bytes": 355855,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/08_Riderless_Elephant_Charge_Defeat/frame_06.png",
+    "bytes": 347045,
+    "type": ".png"
+  },
+  {
+    "path": "02_Soldier_Units/MANIFEST.json",
+    "bytes": 972,
+    "type": ".json"
+  },
+  {
+    "path": "02_Soldier_Units/MASTER_OVERVIEW.jpg",
+    "bytes": 277177,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/01_lush_grass.png",
+    "bytes": 557590,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/02_dry_grass.png",
+    "bytes": 643865,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/03_red_dirt.png",
+    "bytes": 559012,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/04_dirt_path.png",
+    "bytes": 586616,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/05_cracked_clay.png",
+    "bytes": 571509,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/06_stone_paving.png",
+    "bytes": 589897,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/07_wet_mud.png",
+    "bytes": 541714,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/08_sparse_grass.png",
+    "bytes": 599276,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/09_rocky_soil.png",
+    "bytes": 568773,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/CONTACT_SHEET.jpg",
+    "bytes": 252269,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/README.txt",
+    "bytes": 357,
+    "type": ".txt"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_01_Ground_Tiles_LOCKED/manifest.json",
+    "bytes": 4791,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/01_red_rock_cliff_low.png",
+    "bytes": 237470,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/02_red_rock_cliff_tall.png",
+    "bytes": 275218,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/03_large_boulder_cluster.png",
+    "bytes": 167803,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/04_scattered_rock_group.png",
+    "bytes": 109145,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/05_grassy_riverbank_left.png",
+    "bytes": 236365,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/06_grassy_riverbank_right.png",
+    "bytes": 226920,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/07_open_river_water.png",
+    "bytes": 212249,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/08_shallow_rocky_water.png",
+    "bytes": 265045,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/09_small_waterfall.png",
+    "bytes": 303746,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/CONTACT_SHEET.jpg",
+    "bytes": 149346,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/README.txt",
+    "bytes": 360,
+    "type": ".txt"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_02_Terrain_Water/manifest.json",
+    "bytes": 4877,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/01_banyan_tree.png",
+    "bytes": 324325,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/02_neem_tree.png",
+    "bytes": 405150,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/03_date_palm.png",
+    "bytes": 151740,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/04_coconut_palm.png",
+    "bytes": 156500,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/05_mango_tree.png",
+    "bytes": 224170,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/06_young_sapling.png",
+    "bytes": 78475,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/07_leafless_tree.png",
+    "bytes": 130162,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/08_flame_of_the_forest.png",
+    "bytes": 261576,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/09_round_shade_tree.png",
+    "bytes": 186833,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/CONTACT_SHEET.jpg",
+    "bytes": 148650,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/README.txt",
+    "bytes": 342,
+    "type": ".txt"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_03_Trees/manifest.json",
+    "bytes": 4423,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/01_leafy_bush.png",
+    "bytes": 200159,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/02_thorny_bush.png",
+    "bytes": 173338,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/03_lush_grass_tuft.png",
+    "bytes": 191889,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/04_dry_grass_tuft.png",
+    "bytes": 191623,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/05_crop_patch.png",
+    "bytes": 217695,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/06_golden_grain.png",
+    "bytes": 225409,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/07_flowering_shrub.png",
+    "bytes": 192877,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/08_river_reeds_cattails.png",
+    "bytes": 201049,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/09_lotus_water_plants.png",
+    "bytes": 204559,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/CONTACT_SHEET.jpg",
+    "bytes": 142158,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/README.txt",
+    "bytes": 347,
+    "type": ".txt"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_04_Vegetation/manifest.json",
+    "bytes": 4598,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/01_small_mud_thatch_hut.png",
+    "bytes": 173637,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/02_large_thatched_mud_house.png",
+    "bytes": 263891,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/03_tiled_roof_family_house.png",
+    "bytes": 245814,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/04_timber_cottage.png",
+    "bytes": 232847,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/05_raised_granary.png",
+    "bytes": 235414,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/06_grain_storage_shed.png",
+    "bytes": 234778,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/07_small_village_temple.png",
+    "bytes": 186679,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/08_open_cattle_shelter.png",
+    "bytes": 239424,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/09_courtyard_house_gate.png",
+    "bytes": 201735,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/CONTACT_SHEET.jpg",
+    "bytes": 136886,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/README.txt",
+    "bytes": 354,
+    "type": ".txt"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_05_Village_Buildings/manifest.json",
+    "bytes": 4895,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/01_stone_village_well.png",
+    "bytes": 229746,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/02_stepwell.png",
+    "bytes": 257645,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/03_mud_boundary_wall.png",
+    "bytes": 203604,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/04_ornate_village_gate.png",
+    "bytes": 238538,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/05_wooden_rope_fence.png",
+    "bytes": 132110,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/06_thatched_barn.png",
+    "bytes": 263293,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/07_open_village_mandap.png",
+    "bytes": 242107,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/08_lamp_shrine.png",
+    "bytes": 223964,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/09_hand_pump_station.png",
+    "bytes": 187583,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/CONTACT_SHEET.jpg",
+    "bytes": 143343,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/README.txt",
+    "bytes": 355,
+    "type": ".txt"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_06_Village_Structures/manifest.json",
+    "bytes": 4855,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/01_terracotta_water_jar.png",
+    "bytes": 197909,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/02_cooking_pots_and_hearth.png",
+    "bytes": 194006,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/03_woven_basket.png",
+    "bytes": 191077,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/04_lidded_woven_storage_jar.png",
+    "bytes": 241916,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/05_wooden_barrel.png",
+    "bytes": 216913,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/06_bronze_oil_lamp.png",
+    "bytes": 97071,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/07_wooden_table_and_stool.png",
+    "bytes": 207087,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/08_grain_sacks_and_straw.png",
+    "bytes": 304880,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/09_wooden_storage_chest.png",
+    "bytes": 213716,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/CONTACT_SHEET.jpg",
+    "bytes": 133634,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/README.txt",
+    "bytes": 352,
+    "type": ".txt"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_07_Household_Props/manifest.json",
+    "bytes": 4831,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/01_wooden_handcart.png",
+    "bytes": 195431,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/02_wooden_harvest_cart.png",
+    "bytes": 217768,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/03_wooden_plough.png",
+    "bytes": 111550,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/04_spade_shovel_and_fork.png",
+    "bytes": 139553,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/05_sickles_and_wheat_bundle.png",
+    "bytes": 182967,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/06_wooden_rope_harness.png",
+    "bytes": 186479,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/07_haystack.png",
+    "bytes": 267165,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/08_firewood_and_log_pile.png",
+    "bytes": 220297,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/09_woven_grain_baskets.png",
+    "bytes": 294702,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/CONTACT_SHEET.jpg",
+    "bytes": 142337,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/README.txt",
+    "bytes": 358,
+    "type": ".txt"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_08_Farming_Transport/manifest.json",
+    "bytes": 4907,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/01_spiked_wooden_barricade.png",
+    "bytes": 233907,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/02_woven_defensive_palisade.png",
+    "bytes": 189013,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/03_wooden_watchtower.png",
+    "bytes": 207789,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/04_battle_shields.png",
+    "bytes": 268860,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/05_spears_and_arrow_quiver.png",
+    "bytes": 182626,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/06_broken_battle_cart.png",
+    "bytes": 221755,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/07_destroyed_village_gate.png",
+    "bytes": 256284,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/08_wheeled_stone_catapult.png",
+    "bytes": 207485,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/09_battlefield_debris_banner.png",
+    "bytes": 189945,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/CONTACT_SHEET.jpg",
+    "bytes": 149971,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/README.txt",
+    "bytes": 354,
+    "type": ".txt"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_09_Battlefield_Props/manifest.json",
+    "bytes": 4923,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/01_cracked_thatched_mud_hut.png",
+    "bytes": 248920,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/02_collapsed_thatched_shelter.png",
+    "bytes": 225443,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/03_damaged_tiled_roof_house.png",
+    "bytes": 280539,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/04_broken_mud_boundary_wall.png",
+    "bytes": 173639,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/05_shattered_village_gate.png",
+    "bytes": 259055,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/06_burnt_collapsed_barn.png",
+    "bytes": 251005,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/07_stone_rubble_and_carved_fragment.png",
+    "bytes": 212749,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/08_roof_tiles_and_beams_debris.png",
+    "bytes": 170122,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/09_destroyed_wooden_cart.png",
+    "bytes": 213514,
+    "type": ".png"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/CONTACT_SHEET.jpg",
+    "bytes": 160505,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/README.txt",
+    "bytes": 367,
+    "type": ".txt"
+  },
+  {
+    "path": "03_Environment_90_Assets/Batch_10_Damaged_Destroyed_LOCKED/manifest.json",
+    "bytes": 5252,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/FINAL_QC_REPORT.json",
+    "bytes": 953,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/MASTER_CONTACT_SHEET_90_ASSETS.jpg",
+    "bytes": 753586,
+    "type": ".jpg"
+  },
+  {
+    "path": "03_Environment_90_Assets/MASTER_MANIFEST.csv",
+    "bytes": 20555,
+    "type": ".csv"
+  },
+  {
+    "path": "03_Environment_90_Assets/MASTER_MANIFEST.json",
+    "bytes": 47207,
+    "type": ".json"
+  },
+  {
+    "path": "03_Environment_90_Assets/README_PRODUCTION.txt",
+    "bytes": 760,
+    "type": ".txt"
+  },
+  {
+    "path": "README_COMPLETE_COLLECTION.txt",
+    "bytes": 1284,
+    "type": ".txt"
+  }
+]

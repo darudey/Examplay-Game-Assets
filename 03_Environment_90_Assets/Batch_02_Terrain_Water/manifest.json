@@ -1,0 +1,197 @@
+{
+  "batch": "Batch_02_Terrain_Water",
+  "title": "Cliffs, Rocks and Water",
+  "status": "LOCKED",
+  "asset_count": 9,
+  "assets": [
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "01_red_rock_cliff_low.png",
+      "path": "Batch_02_Terrain_Water/01_red_rock_cliff_low.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        52,
+        82,
+        459,
+        429
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "0a3a5ca960e6cfe7219fbf4ff30ef2723c5f14379254517dc6200966981a5a30"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "02_red_rock_cliff_tall.png",
+      "path": "Batch_02_Terrain_Water/02_red_rock_cliff_tall.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        53,
+        74,
+        459,
+        437
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9a188c6b345ca9d36920a5283aa3ca09d11a1dfdb74e9e1c9485a1c918fc4494"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "03_large_boulder_cluster.png",
+      "path": "Batch_02_Terrain_Water/03_large_boulder_cluster.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        38,
+        133,
+        473,
+        379
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "1caea3c03fe789644ded2d0a447f3d1481594c3a4be13d2480b82b01aa674545"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "04_scattered_rock_group.png",
+      "path": "Batch_02_Terrain_Water/04_scattered_rock_group.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        63,
+        151,
+        448,
+        361
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "6fe8b9db5e0a726d5287e97082bbb1a6d66e7d5bd9917562e69c7e18801b095a"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "05_grassy_riverbank_left.png",
+      "path": "Batch_02_Terrain_Water/05_grassy_riverbank_left.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        52,
+        110,
+        459,
+        402
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "b0edd0ff5903c75709e733d380312b884602dd8ff6705323e94a0af55a29b6a1"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "06_grassy_riverbank_right.png",
+      "path": "Batch_02_Terrain_Water/06_grassy_riverbank_right.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        38,
+        111,
+        474,
+        400
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "5b4974e08b9d56172cd612666bcde6487becfd1c2c5b068927351824ed55998c"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "07_open_river_water.png",
+      "path": "Batch_02_Terrain_Water/07_open_river_water.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        58,
+        101,
+        454,
+        411
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "51dcebde47462a9a4f0b0895e0f51effdad9ab171f17c1c3252cead09cc12272"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "08_shallow_rocky_water.png",
+      "path": "Batch_02_Terrain_Water/08_shallow_rocky_water.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        59,
+        100,
+        452,
+        411
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "df0cd8f260e634deb7de8dbb1d270e1898950cbbe53a4fb5fc2f5566458f9d07"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "09_small_waterfall.png",
+      "path": "Batch_02_Terrain_Water/09_small_waterfall.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        50,
+        88,
+        461,
+        423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "0db68a72fa007b84891c2a68637070d52e9daff6bcf3c39a15862d4192bbb471"
+    }
+  ]
+}

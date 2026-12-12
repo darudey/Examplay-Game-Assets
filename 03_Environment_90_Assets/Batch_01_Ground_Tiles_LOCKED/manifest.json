@@ -1,0 +1,197 @@
+{
+  "batch": "Batch_01_Ground_Tiles_LOCKED",
+  "title": "Modular Ground Tiles",
+  "status": "LOCKED",
+  "asset_count": 9,
+  "assets": [
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "01_lush_grass.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/01_lush_grass.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "09451e2b501e4d80bbe7e78ae488024fa9b81d5ceca5ca97c8ad19ed6bb030e9"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "02_dry_grass.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/02_dry_grass.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "78627c6e03c21ffc33ce234622c7f166316fe07441f108c2ee098b3aa0bf52b9"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "03_red_dirt.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/03_red_dirt.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "092146ff739503e8b7c4311abcddfecb3ae3f9035577b0c507bbafd4b2d42329"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "04_dirt_path.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/04_dirt_path.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "f904138e86b03bef5beb62c7869daa5950556c2c5b0a588b4c510bea82aad0e2"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "05_cracked_clay.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/05_cracked_clay.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "bf9155835181b94df3679fc5f1ac24ff626a6329ab824d13812f64e9ebb54d5d"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "06_stone_paving.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/06_stone_paving.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "e8fcc119f9a2c40cac9e8282b43cdb8dd96dcb575d15b08a5bef2b881480b505"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "07_wet_mud.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/07_wet_mud.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "69f88f24fa04d91f3b32b86c485f4bbc3885a7dfdd50122ccb17f43129c108c0"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "08_sparse_grass.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/08_sparse_grass.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "c4a6a637c620c77cdb776125bf779ac12097bb53513f5a37ac240b733f55e667"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "09_rocky_soil.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/09_rocky_soil.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "6a0aeba63cfb90ab101a750dfc6c9d3fdb7c39086ddc1421d9aac67ec3d64526"
+    }
+  ]
+}

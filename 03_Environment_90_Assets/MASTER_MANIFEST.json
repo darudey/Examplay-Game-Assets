@@ -1,0 +1,1900 @@
+{
+  "project": "Examplay Environment",
+  "total_assets": 90,
+  "batches": 10,
+  "status": "APPROVED / LOCKED BY USER",
+  "format": "512x512 RGBA PNG",
+  "runtime_tested": false,
+  "assets": [
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "01_lush_grass.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/01_lush_grass.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "09451e2b501e4d80bbe7e78ae488024fa9b81d5ceca5ca97c8ad19ed6bb030e9"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "02_dry_grass.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/02_dry_grass.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "78627c6e03c21ffc33ce234622c7f166316fe07441f108c2ee098b3aa0bf52b9"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "03_red_dirt.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/03_red_dirt.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "092146ff739503e8b7c4311abcddfecb3ae3f9035577b0c507bbafd4b2d42329"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "04_dirt_path.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/04_dirt_path.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "f904138e86b03bef5beb62c7869daa5950556c2c5b0a588b4c510bea82aad0e2"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "05_cracked_clay.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/05_cracked_clay.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "bf9155835181b94df3679fc5f1ac24ff626a6329ab824d13812f64e9ebb54d5d"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "06_stone_paving.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/06_stone_paving.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "e8fcc119f9a2c40cac9e8282b43cdb8dd96dcb575d15b08a5bef2b881480b505"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "07_wet_mud.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/07_wet_mud.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "69f88f24fa04d91f3b32b86c485f4bbc3885a7dfdd50122ccb17f43129c108c0"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "08_sparse_grass.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/08_sparse_grass.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "c4a6a637c620c77cdb776125bf779ac12097bb53513f5a37ac240b733f55e667"
+    },
+    {
+      "batch": "Batch_01_Ground_Tiles_LOCKED",
+      "batch_title": "Modular Ground Tiles",
+      "filename": "09_rocky_soil.png",
+      "path": "Batch_01_Ground_Tiles_LOCKED/09_rocky_soil.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        12,
+        12,
+        500,
+        500
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "6a0aeba63cfb90ab101a750dfc6c9d3fdb7c39086ddc1421d9aac67ec3d64526"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "01_red_rock_cliff_low.png",
+      "path": "Batch_02_Terrain_Water/01_red_rock_cliff_low.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        52,
+        82,
+        459,
+        429
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "0a3a5ca960e6cfe7219fbf4ff30ef2723c5f14379254517dc6200966981a5a30"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "02_red_rock_cliff_tall.png",
+      "path": "Batch_02_Terrain_Water/02_red_rock_cliff_tall.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        53,
+        74,
+        459,
+        437
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9a188c6b345ca9d36920a5283aa3ca09d11a1dfdb74e9e1c9485a1c918fc4494"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "03_large_boulder_cluster.png",
+      "path": "Batch_02_Terrain_Water/03_large_boulder_cluster.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        38,
+        133,
+        473,
+        379
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "1caea3c03fe789644ded2d0a447f3d1481594c3a4be13d2480b82b01aa674545"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "04_scattered_rock_group.png",
+      "path": "Batch_02_Terrain_Water/04_scattered_rock_group.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        63,
+        151,
+        448,
+        361
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "6fe8b9db5e0a726d5287e97082bbb1a6d66e7d5bd9917562e69c7e18801b095a"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "05_grassy_riverbank_left.png",
+      "path": "Batch_02_Terrain_Water/05_grassy_riverbank_left.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        52,
+        110,
+        459,
+        402
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "b0edd0ff5903c75709e733d380312b884602dd8ff6705323e94a0af55a29b6a1"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "06_grassy_riverbank_right.png",
+      "path": "Batch_02_Terrain_Water/06_grassy_riverbank_right.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        38,
+        111,
+        474,
+        400
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "5b4974e08b9d56172cd612666bcde6487becfd1c2c5b068927351824ed55998c"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "07_open_river_water.png",
+      "path": "Batch_02_Terrain_Water/07_open_river_water.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        58,
+        101,
+        454,
+        411
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "51dcebde47462a9a4f0b0895e0f51effdad9ab171f17c1c3252cead09cc12272"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "08_shallow_rocky_water.png",
+      "path": "Batch_02_Terrain_Water/08_shallow_rocky_water.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        59,
+        100,
+        452,
+        411
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "df0cd8f260e634deb7de8dbb1d270e1898950cbbe53a4fb5fc2f5566458f9d07"
+    },
+    {
+      "batch": "Batch_02_Terrain_Water",
+      "batch_title": "Cliffs, Rocks and Water",
+      "filename": "09_small_waterfall.png",
+      "path": "Batch_02_Terrain_Water/09_small_waterfall.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        50,
+        88,
+        461,
+        423
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "0db68a72fa007b84891c2a68637070d52e9daff6bcf3c39a15862d4192bbb471"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "01_banyan_tree.png",
+      "path": "Batch_03_Trees/01_banyan_tree.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        43,
+        68,
+        468,
+        443
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "14cc05347388bb60f9da452ecb6a4c5e5ba1394b1c05d308050094317232370e"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "02_neem_tree.png",
+      "path": "Batch_03_Trees/02_neem_tree.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        22,
+        21,
+        489,
+        491
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "2f50a96d5ce467b4819f98484841777b5b958f1ee14377577e32c261b98310ce"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "03_date_palm.png",
+      "path": "Batch_03_Trees/03_date_palm.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        114,
+        63,
+        397,
+        449
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "d7d3ed1910e3fafe5859221eedee023352676041b352185d4468710868719a72"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "04_coconut_palm.png",
+      "path": "Batch_03_Trees/04_coconut_palm.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        97,
+        67,
+        414,
+        444
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "6044b3fb5d04c53afca0edb530e9c7363048aca2034ed2894fa7d62ebe8f3ab6"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "05_mango_tree.png",
+      "path": "Batch_03_Trees/05_mango_tree.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        53,
+        79,
+        459,
+        433
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "54e91803cb7bfcdbe577ccc00dcda2927506c36fdde287a8be954b28490cb7d3"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "06_young_sapling.png",
+      "path": "Batch_03_Trees/06_young_sapling.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        139,
+        96,
+        372,
+        416
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "1122620dfade727176d3eda690aa7593e307b72ca40bf32503ec12036ecfba5c"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "07_leafless_tree.png",
+      "path": "Batch_03_Trees/07_leafless_tree.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        65,
+        70,
+        446,
+        441
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "392253d2f5817eef3d66754c4778e7b1b58b6530e0e273995d391b22d2730649"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "08_flame_of_the_forest.png",
+      "path": "Batch_03_Trees/08_flame_of_the_forest.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        37,
+        69,
+        475,
+        442
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "63ca6333cb49f59675b5d544f35094e2fe57bd79ff8e5df2a91fe0f73c1d4daa"
+    },
+    {
+      "batch": "Batch_03_Trees",
+      "batch_title": "Trees",
+      "filename": "09_round_shade_tree.png",
+      "path": "Batch_03_Trees/09_round_shade_tree.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        83,
+        69,
+        429,
+        443
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "e69a214535d0f156ccbb1a24191dc964205f0a9235b35a912548f68a29555ad2"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "01_leafy_bush.png",
+      "path": "Batch_04_Vegetation/01_leafy_bush.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        63,
+        109,
+        448,
+        402
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "285035e3c8b3d1f776aabdc3ee8fc2a77cb26894057d5becece9857af9024940"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "02_thorny_bush.png",
+      "path": "Batch_04_Vegetation/02_thorny_bush.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        56,
+        110,
+        455,
+        401
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "6ae99ec1082ef9f6f6d4784f4b0ef728c0b52f51bcd32e983bf355a1d8779a49"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "03_lush_grass_tuft.png",
+      "path": "Batch_04_Vegetation/03_lush_grass_tuft.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        103,
+        457,
+        408
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "2c7bc19687660fba2807d60f9232c8e3db045f841cb76d08494607c3ad3d7c43"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "04_dry_grass_tuft.png",
+      "path": "Batch_04_Vegetation/04_dry_grass_tuft.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        61,
+        106,
+        450,
+        406
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "10a67d58d37c70f3a90645a1a48e35c384234e8700f13ea08969792ba5766698"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "05_crop_patch.png",
+      "path": "Batch_04_Vegetation/05_crop_patch.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        57,
+        81,
+        455,
+        431
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "ec612abdbfe006059aa77cee9902a77d08c571aaabca7282db75aa8c1b29e623"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "06_golden_grain.png",
+      "path": "Batch_04_Vegetation/06_golden_grain.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        60,
+        92,
+        452,
+        419
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9ab02e59ea27228cf40770fc1f910088e8c7901e511f57b82d392c4816cdae80"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "07_flowering_shrub.png",
+      "path": "Batch_04_Vegetation/07_flowering_shrub.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        61,
+        114,
+        451,
+        398
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "de6dafbf54c224d25cbfb4c7033f565fd6907d3497ad0b7db961bcad3cd08369"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "08_river_reeds_cattails.png",
+      "path": "Batch_04_Vegetation/08_river_reeds_cattails.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        59,
+        80,
+        452,
+        432
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "a9fa632d91cd9eee336d846c542c3df54ec9b9070a682a965f64ac088c26543d"
+    },
+    {
+      "batch": "Batch_04_Vegetation",
+      "batch_title": "Vegetation",
+      "filename": "09_lotus_water_plants.png",
+      "path": "Batch_04_Vegetation/09_lotus_water_plants.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        58,
+        105,
+        454,
+        406
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "75f838d32782537196b1c0fa333de9db3d217cc60789905608b8383e5cac0479"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "01_small_mud_thatch_hut.png",
+      "path": "Batch_05_Village_Buildings/01_small_mud_thatch_hut.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        89,
+        115,
+        399,
+        397
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "136a29ca79927d9e5a3c86d67c28a8cde04ffa01482fe95f73f20a189c0ca456"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "02_large_thatched_mud_house.png",
+      "path": "Batch_05_Village_Buildings/02_large_thatched_mud_house.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        26,
+        118,
+        484,
+        394
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "5a05cc4ca258b8d3e4edccb10408cff57d315d90a8aaea95536d45a3e37b63a8"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "03_tiled_roof_family_house.png",
+      "path": "Batch_05_Village_Buildings/03_tiled_roof_family_house.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        26,
+        118,
+        486,
+        393
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "88a37148df25d1fa99c1145cfd4af0677e4548d2c1c33374c6a08bb7cb4f7960"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "04_timber_cottage.png",
+      "path": "Batch_05_Village_Buildings/04_timber_cottage.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        52,
+        71,
+        460,
+        374
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "c6cdcd2f0839db22fa06de0e23fc6615339bc8d9c218df74a9e2dd557bf82ebc"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "05_raised_granary.png",
+      "path": "Batch_05_Village_Buildings/05_raised_granary.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        77,
+        85,
+        431,
+        427
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9b0965303d25814cf4de8dc29a3f71c70f3a8f4d5a86762c8a6a8e07a7203529"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "06_grain_storage_shed.png",
+      "path": "Batch_05_Village_Buildings/06_grain_storage_shed.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        53,
+        117,
+        459,
+        397
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "808f0242c5132fa9225d7c17dff48bcba99c6e2c01fa1c0b7044600bebfa8c7d"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "07_small_village_temple.png",
+      "path": "Batch_05_Village_Buildings/07_small_village_temple.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        63,
+        66,
+        383,
+        445
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "37a9f2ba7118f185d2e87705350b63bbecaa46a8b87ab0d0e8e6d25373c36e61"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "08_open_cattle_shelter.png",
+      "path": "Batch_05_Village_Buildings/08_open_cattle_shelter.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        22,
+        119,
+        490,
+        393
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9d9cba8e0b90e5fc11f05c035c36713b8eb36b4f867b35612fbe97fff570dd9b"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "09_courtyard_house_gate.png",
+      "path": "Batch_05_Village_Buildings/09_courtyard_house_gate.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        80,
+        128,
+        432,
+        383
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "0741060f9ed2d70081c7a0bc6de1e859409dc7df381df01958a89d38012dca96"
+    },
+    {
+      "batch": "Batch_06_Village_Structures",
+      "batch_title": "Village Structures",
+      "filename": "01_stone_village_well.png",
+      "path": "Batch_06_Village_Structures/01_stone_village_well.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        59,
+        59,
+        454,
+        403
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "b380b4137eba54124465814b405af8761ec075a8a9bf0bc16c6e9400e4abde7d"
+    },
+    {
+      "batch": "Batch_06_Village_Structures",
+      "batch_title": "Village Structures",
+      "filename": "02_stepwell.png",
+      "path": "Batch_06_Village_Structures/02_stepwell.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        49,
+        95,
+        459,
+        417
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9b67b23d23cfdb2fbecfe63d34c5db7b4135d4899ae22246eaba702536bd551a"
+    },
+    {
+      "batch": "Batch_06_Village_Structures",
+      "batch_title": "Village Structures",
+      "filename": "03_mud_boundary_wall.png",
+      "path": "Batch_06_Village_Structures/03_mud_boundary_wall.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        109,
+        462,
+        402
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "35fa36a93a33ed1a33faab41488d95dd2d10edd209152fb894492673cc8f4e6c"
+    },
+    {
+      "batch": "Batch_06_Village_Structures",
+      "batch_title": "Village Structures",
+      "filename": "04_ornate_village_gate.png",
+      "path": "Batch_06_Village_Structures/04_ornate_village_gate.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        52,
+        76,
+        462,
+        435
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "79ae8d3f59902c2811638b8a480422f37dfb387cd1af8be0a8c108722640e62e"
+    },
+    {
+      "batch": "Batch_06_Village_Structures",
+      "batch_title": "Village Structures",
+      "filename": "05_wooden_rope_fence.png",
+      "path": "Batch_06_Village_Structures/05_wooden_rope_fence.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        79,
+        100,
+        445,
+        307
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "49f9285e6adcd28802550ce2410dc8726eb25126f21dfab89b76a13b5fc225b4"
+    },
+    {
+      "batch": "Batch_06_Village_Structures",
+      "batch_title": "Village Structures",
+      "filename": "06_thatched_barn.png",
+      "path": "Batch_06_Village_Structures/06_thatched_barn.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        28,
+        128,
+        484,
+        385
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "bf7b2bbe775300ff69183fd4432569fdf7025846a6dc6089c510a3ab9652622d"
+    },
+    {
+      "batch": "Batch_06_Village_Structures",
+      "batch_title": "Village Structures",
+      "filename": "07_open_village_mandap.png",
+      "path": "Batch_06_Village_Structures/07_open_village_mandap.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        51,
+        70,
+        461,
+        442
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "8116c7cb2764d92c95e33b3e7c6e81904e5f18848215d5bdf84b8c683645a3a6"
+    },
+    {
+      "batch": "Batch_06_Village_Structures",
+      "batch_title": "Village Structures",
+      "filename": "08_lamp_shrine.png",
+      "path": "Batch_06_Village_Structures/08_lamp_shrine.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        59,
+        68,
+        456,
+        443
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "132d87f261f13aca94e3488e5c9960007625eca881a937048b715ba860ffb6ca"
+    },
+    {
+      "batch": "Batch_06_Village_Structures",
+      "batch_title": "Village Structures",
+      "filename": "09_hand_pump_station.png",
+      "path": "Batch_06_Village_Structures/09_hand_pump_station.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        53,
+        82,
+        457,
+        429
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "a01cb30713778e387d8c714115f172913f3dfdc178ca7571c31e9002540041c0"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "01_terracotta_water_jar.png",
+      "path": "Batch_07_Household_Props/01_terracotta_water_jar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        82,
+        90,
+        430,
+        422
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "785b864203f83fa85cfb786c0b19d77c2ec6c020aaae0c15ed30faeac2829fe5"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "02_cooking_pots_and_hearth.png",
+      "path": "Batch_07_Household_Props/02_cooking_pots_and_hearth.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        106,
+        458,
+        406
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "719d4ec655ae3ec5893194f1112429da787526a66dacb532d9b1c5f2102eba50"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "03_woven_basket.png",
+      "path": "Batch_07_Household_Props/03_woven_basket.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        76,
+        115,
+        435,
+        396
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "cf8a53aee807ff00416cf63988544e4b796570364ee803496e2c8e00f0e654f7"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "04_lidded_woven_storage_jar.png",
+      "path": "Batch_07_Household_Props/04_lidded_woven_storage_jar.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        88,
+        78,
+        424,
+        433
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "f7bbc1fd923466484ea5ea80801ac07e8ce6c7b8d8c42cf51e2a06c4f72829d7"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "05_wooden_barrel.png",
+      "path": "Batch_07_Household_Props/05_wooden_barrel.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        93,
+        84,
+        419,
+        428
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "6806e7d08f00961bb30a21cd87afaef6ab649e22dc6d9c65cdce084e7d14a939"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "06_bronze_oil_lamp.png",
+      "path": "Batch_07_Household_Props/06_bronze_oil_lamp.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        119,
+        93,
+        392,
+        419
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "b1f113047e8d476951910a9e67eebe2c250c2ad44a558e4ad66f7a1332d0df48"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "07_wooden_table_and_stool.png",
+      "path": "Batch_07_Household_Props/07_wooden_table_and_stool.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        98,
+        458,
+        414
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "c8f88a98f37049b9d08c60b344f2b5aa9418a43fac27bd88642caac6f83a3868"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "08_grain_sacks_and_straw.png",
+      "path": "Batch_07_Household_Props/08_grain_sacks_and_straw.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        49,
+        82,
+        462,
+        430
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "cb4ce47a62fc5a42f816d79a33f76016eed04f89c6ebc7d3883e5f4bf8a46690"
+    },
+    {
+      "batch": "Batch_07_Household_Props",
+      "batch_title": "Household Props",
+      "filename": "09_wooden_storage_chest.png",
+      "path": "Batch_07_Household_Props/09_wooden_storage_chest.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        56,
+        117,
+        455,
+        395
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "37503211a9f609ad305885201f5534a88acf61d81cdd9ca49c0fc15f2f144f29"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "01_wooden_handcart.png",
+      "path": "Batch_08_Farming_Transport/01_wooden_handcart.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        50,
+        108,
+        462,
+        404
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "564e99b952f0f2bd48557bcf61ca9e6b1367e1e9687bc2f76bcd4db2d351add5"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "02_wooden_harvest_cart.png",
+      "path": "Batch_08_Farming_Transport/02_wooden_harvest_cart.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        51,
+        97,
+        460,
+        415
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "193896700a8cc7f8155547254f8e85cd261014a3f591659a7c0cd5c3b1f13ef8"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "03_wooden_plough.png",
+      "path": "Batch_08_Farming_Transport/03_wooden_plough.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        71,
+        109,
+        441,
+        403
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "f0a8aaffc4eab1ea8e4b3150a63213bfba678cebc7ba55bf99d4e5fde7ae3738"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "04_spade_shovel_and_fork.png",
+      "path": "Batch_08_Farming_Transport/04_spade_shovel_and_fork.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        84,
+        75,
+        427,
+        437
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "e6ed8b118378dadc7dfdc1008a9d4ed92a897cb03aa5787b0dd5f20f292a31c9"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "05_sickles_and_wheat_bundle.png",
+      "path": "Batch_08_Farming_Transport/05_sickles_and_wheat_bundle.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        66,
+        103,
+        445,
+        409
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "eca8df1a0f00b9aa1a0cdda67a4285799e3b32c12f64cf0430038caed00c7734"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "06_wooden_rope_harness.png",
+      "path": "Batch_08_Farming_Transport/06_wooden_rope_harness.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        96,
+        458,
+        415
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "3b2c6130ffeebd2c811862e1e68763f6dd9e202dfdf1afd091d7a2ae3e3d7ccf"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "07_haystack.png",
+      "path": "Batch_08_Farming_Transport/07_haystack.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        61,
+        71,
+        450,
+        440
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "34746485d736902bf1e4c5e8a6755cba7a7ba717eb6c0bebd88dde3aaf08b7f5"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "08_firewood_and_log_pile.png",
+      "path": "Batch_08_Farming_Transport/08_firewood_and_log_pile.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        60,
+        115,
+        451,
+        397
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "0247c7874a09c9c27b807f81c67b0b1f7f98b6e5900e351e4c7db403032c7eea"
+    },
+    {
+      "batch": "Batch_08_Farming_Transport",
+      "batch_title": "Farming and Transport",
+      "filename": "09_woven_grain_baskets.png",
+      "path": "Batch_08_Farming_Transport/09_woven_grain_baskets.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        90,
+        465,
+        422
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "dc39feb033e279cf2518e0f52ce9fc30f5320e727f20cda8349bb990b04167f1"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "01_spiked_wooden_barricade.png",
+      "path": "Batch_09_Battlefield_Props/01_spiked_wooden_barricade.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        87,
+        457,
+        425
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "fe55d2a0651893414b0f2668af22e6a9597650c848d81f79ae171909bca7ad37"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "02_woven_defensive_palisade.png",
+      "path": "Batch_09_Battlefield_Props/02_woven_defensive_palisade.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        53,
+        99,
+        459,
+        413
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "7b09498fcd8c4bae3487cc83d58c990cf9f2643c8ec69e2116f990fd1fd4c1af"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "03_wooden_watchtower.png",
+      "path": "Batch_09_Battlefield_Props/03_wooden_watchtower.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        80,
+        55,
+        432,
+        457
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "24379f49b9a9e8392f54d26c81ffa362c186c1695a88d721b76f814920f48d2f"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "04_battle_shields.png",
+      "path": "Batch_09_Battlefield_Props/04_battle_shields.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        92,
+        465,
+        419
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "342caf7e429044447523c933e597dd4fd7d928928716bf792ed2f1d0d7652f2d"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "05_spears_and_arrow_quiver.png",
+      "path": "Batch_09_Battlefield_Props/05_spears_and_arrow_quiver.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        63,
+        465,
+        449
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9b90d402ce6c8177a8d21c365f080aeff3a1ef7d21e2b377561b1be3e9d998ab"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "06_broken_battle_cart.png",
+      "path": "Batch_09_Battlefield_Props/06_broken_battle_cart.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        113,
+        465,
+        399
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "0c5a969d291b8a38cbc1942e4af258e6a36238af6ffd178ba410cbd86fb75ae2"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "07_destroyed_village_gate.png",
+      "path": "Batch_09_Battlefield_Props/07_destroyed_village_gate.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        84,
+        464,
+        427
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "7f2962b4233499ad987a1e0f616535912a3522166b78eabe7bc5be8204349896"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "08_wheeled_stone_catapult.png",
+      "path": "Batch_09_Battlefield_Props/08_wheeled_stone_catapult.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        51,
+        73,
+        460,
+        438
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "7019cefdd7b366bf71b49b19f721fbdf804aeb30e13f6cc4168d648cce14a12e"
+    },
+    {
+      "batch": "Batch_09_Battlefield_Props",
+      "batch_title": "Battlefield Props",
+      "filename": "09_battlefield_debris_banner.png",
+      "path": "Batch_09_Battlefield_Props/09_battlefield_debris_banner.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        102,
+        465,
+        409
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "a5139ba5b6e04fafe5929a8e7883164c3ee57708811fa63da6e22050806079fe"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "01_cracked_thatched_mud_hut.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/01_cracked_thatched_mud_hut.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        56,
+        86,
+        456,
+        425
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "5d7aa0bc5c8fbb4b46af5618ab388859b94c1acad20ad5c75389cad0a72a216c"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "02_collapsed_thatched_shelter.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/02_collapsed_thatched_shelter.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        50,
+        119,
+        461,
+        392
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "c1ed4e6f48700b35bace846e5acb815ca1a44ae39aecd24ec7d30e6ef7341a42"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "03_damaged_tiled_roof_house.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/03_damaged_tiled_roof_house.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        48,
+        87,
+        464,
+        425
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "98ac3249e17f972074095e1ebb9ba2519cb20f84d2fc48c3c628fc6b33e34a93"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "04_broken_mud_boundary_wall.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/04_broken_mud_boundary_wall.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        49,
+        126,
+        463,
+        385
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "b5cd702416ab1cf5cb379147813dc0e115ca4478834704e293af49a9f1340cfe"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "05_shattered_village_gate.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/05_shattered_village_gate.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        49,
+        85,
+        462,
+        426
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "98a593d1e4b0d8bc016751a94f2331ce45ce117f92a24cb681af61c0e5ae40d7"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "06_burnt_collapsed_barn.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/06_burnt_collapsed_barn.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        47,
+        94,
+        465,
+        417
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "687a8da91e7ede07f3a6b1aaa009d91984764e37e80118f7c1ab392f1b8c029e"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "07_stone_rubble_and_carved_fragment.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/07_stone_rubble_and_carved_fragment.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        52,
+        105,
+        459,
+        406
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "bc053e1e585e465677310775019c933a093e4b990b02a50f909a0db86416907a"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "08_roof_tiles_and_beams_debris.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/08_roof_tiles_and_beams_debris.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        54,
+        149,
+        457,
+        363
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9acc71ad4fcedefa8b87f01a1552e8a34053aad0ca3328cc4d95c51b8ceaf37f"
+    },
+    {
+      "batch": "Batch_10_Damaged_Destroyed_LOCKED",
+      "batch_title": "Damaged and Destroyed Variants",
+      "filename": "09_destroyed_wooden_cart.png",
+      "path": "Batch_10_Damaged_Destroyed_LOCKED/09_destroyed_wooden_cart.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        57,
+        99,
+        454,
+        413
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "589d4eec278560e45bcd3c437be4893a193dbdc54c4dac720e2f5757c5f909a1"
+    }
+  ]
+}

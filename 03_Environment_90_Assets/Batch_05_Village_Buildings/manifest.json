@@ -1,0 +1,197 @@
+{
+  "batch": "Batch_05_Village_Buildings",
+  "title": "Village Buildings",
+  "status": "LOCKED",
+  "asset_count": 9,
+  "assets": [
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "01_small_mud_thatch_hut.png",
+      "path": "Batch_05_Village_Buildings/01_small_mud_thatch_hut.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        89,
+        115,
+        399,
+        397
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "136a29ca79927d9e5a3c86d67c28a8cde04ffa01482fe95f73f20a189c0ca456"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "02_large_thatched_mud_house.png",
+      "path": "Batch_05_Village_Buildings/02_large_thatched_mud_house.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        26,
+        118,
+        484,
+        394
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "5a05cc4ca258b8d3e4edccb10408cff57d315d90a8aaea95536d45a3e37b63a8"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "03_tiled_roof_family_house.png",
+      "path": "Batch_05_Village_Buildings/03_tiled_roof_family_house.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        26,
+        118,
+        486,
+        393
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "88a37148df25d1fa99c1145cfd4af0677e4548d2c1c33374c6a08bb7cb4f7960"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "04_timber_cottage.png",
+      "path": "Batch_05_Village_Buildings/04_timber_cottage.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        52,
+        71,
+        460,
+        374
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "c6cdcd2f0839db22fa06de0e23fc6615339bc8d9c218df74a9e2dd557bf82ebc"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "05_raised_granary.png",
+      "path": "Batch_05_Village_Buildings/05_raised_granary.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        77,
+        85,
+        431,
+        427
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9b0965303d25814cf4de8dc29a3f71c70f3a8f4d5a86762c8a6a8e07a7203529"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "06_grain_storage_shed.png",
+      "path": "Batch_05_Village_Buildings/06_grain_storage_shed.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        53,
+        117,
+        459,
+        397
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "808f0242c5132fa9225d7c17dff48bcba99c6e2c01fa1c0b7044600bebfa8c7d"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "07_small_village_temple.png",
+      "path": "Batch_05_Village_Buildings/07_small_village_temple.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        63,
+        66,
+        383,
+        445
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "37a9f2ba7118f185d2e87705350b63bbecaa46a8b87ab0d0e8e6d25373c36e61"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "08_open_cattle_shelter.png",
+      "path": "Batch_05_Village_Buildings/08_open_cattle_shelter.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        22,
+        119,
+        490,
+        393
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "9d9cba8e0b90e5fc11f05c035c36713b8eb36b4f867b35612fbe97fff570dd9b"
+    },
+    {
+      "batch": "Batch_05_Village_Buildings",
+      "batch_title": "Village Buildings",
+      "filename": "09_courtyard_house_gate.png",
+      "path": "Batch_05_Village_Buildings/09_courtyard_house_gate.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "alpha_bbox": [
+        80,
+        128,
+        432,
+        383
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "LOCKED",
+      "sha256": "0741060f9ed2d70081c7a0bc6de1e859409dc7df381df01958a89d38012dca96"
+    }
+  ]
+}
